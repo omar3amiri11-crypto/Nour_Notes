@@ -7,9 +7,7 @@ jobs:
     - uses: actions/checkout@v4
     - name: فك ضغط المشروع
       run: |
-        unzip -o nour-notes.zip -d .
-        mv nour-notes/* . 2>/dev/null || true
-        rm -rf nour-notes nour-notes.zip
+        unzip -o nour-notes.zip
     - name: إعداد جافا 17
       uses: actions/setup-java@v4
       with:
